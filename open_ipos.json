@@ -1,1 +1,12 @@
-[]
+[
+  {
+    "name": "Monomark Engineering India Limited",
+    "symbol": "MONOMARK",
+    "type": "mainboard"
+  },
+  {
+    "name": "Swara Baby Products Limited",
+    "symbol": "SWARA",
+    "type": "mainboard"
+  }
+]
