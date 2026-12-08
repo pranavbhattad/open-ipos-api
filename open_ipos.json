@@ -1,12 +1,22 @@
 [
   {
-    "name": "Vishwas Refoils & Consumer Limited",
-    "symbol": "VRCL",
-    "type": "SME"
+    "name": "Travelstack Tech Limited",
+    "symbol": "TRAVELPLUS",
+    "type": "mainboard"
   },
   {
-    "name": "Encube Ethicals Limited",
-    "symbol": "ENCUBE",
+    "name": "Tmc Transformers (india) Limited",
+    "symbol": "TMCINDIA",
     "type": "mainboard"
+  },
+  {
+    "name": "Integris Medtech Limited",
+    "symbol": "INTEGRIS",
+    "type": "mainboard"
+  },
+  {
+    "name": "Shree Balajee Tapes and Packaging Limited",
+    "symbol": "SBTAPES",
+    "type": "SME"
   }
 ]
