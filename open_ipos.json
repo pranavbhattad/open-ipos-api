@@ -1,22 +1,22 @@
 [
   {
-    "name": "Travelstack Tech Limited",
-    "symbol": "TRAVELPLUS",
+    "name": "Gujarat Victory Forgings Limited",
+    "symbol": "GUJVICTORY",
     "type": "mainboard"
   },
   {
-    "name": "Tmc Transformers (india) Limited",
-    "symbol": "TMCINDIA",
-    "type": "mainboard"
+    "name": "Shreyas Fabtech Limited",
+    "symbol": "SFABTECH",
+    "type": "SME"
   },
   {
-    "name": "Integris Medtech Limited",
-    "symbol": "INTEGRIS",
-    "type": "mainboard"
+    "name": "Cloud Interiors Limited",
+    "symbol": "CLOUD",
+    "type": "SME"
   },
   {
-    "name": "Shree Balajee Tapes and Packaging Limited",
-    "symbol": "SBTAPES",
+    "name": "Yogiraj Powertech Limited",
+    "symbol": "YOGIRAJ",
     "type": "SME"
   }
 ]
