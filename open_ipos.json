@@ -1,17 +1,17 @@
 [
   {
-    "name": "Mehta Hitech Industries Limited",
-    "symbol": "MEHTAHITEC",
-    "type": "mainboard"
-  },
-  {
-    "name": "Milestone Gears Limited",
-    "symbol": "MILEGEARS",
-    "type": "mainboard"
-  },
-  {
-    "name": "Mother Agri Food Limited",
-    "symbol": "MOTHERAGRI",
+    "name": "Aditya Creative Ornaments Limited",
+    "symbol": "ACOL",
     "type": "SME"
+  },
+  {
+    "name": "Veritas Finance Limited",
+    "symbol": "VERITASFIN",
+    "type": "mainboard"
+  },
+  {
+    "name": "Incred Holdings Limited",
+    "symbol": "INCRDFIN",
+    "type": "mainboard"
   }
 ]
