@@ -1,22 +1,17 @@
 [
   {
-    "name": "Gujarat Victory Forgings Limited",
-    "symbol": "GUJVICTORY",
+    "name": "Mehta Hitech Industries Limited",
+    "symbol": "MEHTAHITEC",
     "type": "mainboard"
   },
   {
-    "name": "Shreyas Fabtech Limited",
-    "symbol": "SFABTECH",
-    "type": "SME"
+    "name": "Milestone Gears Limited",
+    "symbol": "MILEGEARS",
+    "type": "mainboard"
   },
   {
-    "name": "Cloud Interiors Limited",
-    "symbol": "CLOUD",
-    "type": "SME"
-  },
-  {
-    "name": "Yogiraj Powertech Limited",
-    "symbol": "YOGIRAJ",
+    "name": "Mother Agri Food Limited",
+    "symbol": "MOTHERAGRI",
     "type": "SME"
   }
 ]
