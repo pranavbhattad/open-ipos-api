@@ -1,9 +1,6 @@
 name: Fetch IPOs
 
 on:
-  schedule:
-    - cron: '1 0 * * 1-5'
-      timezone: 'Asia/Kolkata'
   workflow_dispatch:
 
 permissions:
