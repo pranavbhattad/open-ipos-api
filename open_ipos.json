@@ -1,12 +1,17 @@
 [
   {
-    "name": "Social Worth Technologies Limited",
-    "symbol": "FIBE",
+    "name": "Oravel Stays Limited",
+    "symbol": "PRISMOYO",
     "type": "mainboard"
   },
   {
-    "name": "Lalbaba Engineering Limited",
-    "symbol": "LALBABA",
+    "name": "Atomberg Technologies Limited",
+    "symbol": "ATOMBERG",
     "type": "mainboard"
+  },
+  {
+    "name": "Govindah Nutrition Limited",
+    "symbol": "GOVIN",
+    "type": "SME"
   }
 ]
