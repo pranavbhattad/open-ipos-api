@@ -44,20 +44,3 @@ jobs:
           else
             echo "JSON unchanged; no commit needed."
           fi
-
-      - name: Prepare GitHub Pages files
-        run: |
-          mkdir -p public
-          cp open_ipos.json public/open_ipos.json
-
-      - name: Upload Pages artifact
-        uses: actions/upload-pages-artifact@v3
-        with:
-          path: public
-
-      - name: Wait for artifact metadata
-        run: sleep 15
-
-      - name: Deploy to GitHub Pages
-        id: deployment
-        uses: actions/deploy-pages@v4
