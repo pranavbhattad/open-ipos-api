@@ -1,1 +1,17 @@
-[]
+[
+  {
+    "name": "Dasra Healthcare Limited",
+    "symbol": "DASRA",
+    "type": "SME"
+  },
+  {
+    "name": "Alps Digital Devices Limited",
+    "symbol": "ADD",
+    "type": "SME"
+  },
+  {
+    "name": "Paptech Corp Limited",
+    "symbol": "PAPTECH",
+    "type": "SME"
+  }
+]
