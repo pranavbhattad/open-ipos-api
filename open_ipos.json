@@ -1,17 +1,12 @@
 [
   {
-    "name": "Dasra Healthcare Limited",
-    "symbol": "DASRA",
-    "type": "SME"
+    "name": "Svatantra Microfin Limited",
+    "symbol": "SVATANTRA",
+    "type": "mainboard"
   },
   {
-    "name": "Alps Digital Devices Limited",
-    "symbol": "ADD",
-    "type": "SME"
-  },
-  {
-    "name": "Paptech Corp Limited",
-    "symbol": "PAPTECH",
-    "type": "SME"
+    "name": "Sillverton Industries Limited",
+    "symbol": "SILLVERTON",
+    "type": "mainboard"
   }
 ]
