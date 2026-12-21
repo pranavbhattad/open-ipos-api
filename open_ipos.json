@@ -1,27 +1,12 @@
 [
   {
-    "name": "Carlsberg India Limited",
-    "symbol": "CARLINDIA",
+    "name": "Anjali Labtech Limited",
+    "symbol": "ANJALILAB",
     "type": "mainboard"
   },
   {
-    "name": "Appl Containers Limited",
-    "symbol": "APPLCONTNR",
-    "type": "mainboard"
-  },
-  {
-    "name": "Ujin Pharma Limited",
-    "symbol": "UJINPHARMA",
-    "type": "mainboard"
-  },
-  {
-    "name": "Hotel Polo Towers Limited",
-    "symbol": "HOTELPOLO",
-    "type": "mainboard"
-  },
-  {
-    "name": "Harit Industries Limited",
-    "symbol": "HARITIND",
+    "name": "Apar Advertisers Limited",
+    "symbol": "APARADVT",
     "type": "SME"
   }
 ]
