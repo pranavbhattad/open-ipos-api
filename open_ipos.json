@@ -1,12 +1,17 @@
 [
   {
-    "name": "Neptune Holidays Limited",
-    "symbol": "NEP",
-    "type": "SME"
+    "name": "Supreet Chemicals Limited",
+    "symbol": "SUPREET",
+    "type": "mainboard"
   },
   {
-    "name": "Eco Fuel Systems (India) Limited",
-    "symbol": "ECOFUEL",
-    "type": "SME"
+    "name": "Sagar Defence Engineering Limited",
+    "symbol": "SDE",
+    "type": "mainboard"
+  },
+  {
+    "name": "Krishna Buildspace Limited",
+    "symbol": "KBUILD",
+    "type": "mainboard"
   }
 ]
